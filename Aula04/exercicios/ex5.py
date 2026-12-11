@@ -20,7 +20,7 @@ print(df.head(10))
 
 
 #Exibição dos resultados:
-fig = px.scatter(
+fig = px.scatter(#grafico de dispersão
     df,
     x="rotacao_rpm",
     y="temperatura_c",
