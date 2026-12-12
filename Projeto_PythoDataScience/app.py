@@ -99,14 +99,22 @@ st.sidebar.divider()
 st.sidebar.subheader("Instituição")
 
 st.sidebar.write(
-    "Pós-graduação em Data Science e Big Data na Indústria"
+    "Escola e Faculade Senai Roberto Mange"
+)
+
+st.sidebar.write(
+    "Aluno: Lucas santino da Silva",
+    "Professor: Daniel Vieira"
 )
 
 st.sidebar.divider()
 
 st.sidebar.subheader("Disciplina")
 
-st.sidebar.write("Python para Data Science")
+st.sidebar.write(
+    "Python para Data Science", 
+    "Pós-graduação em Data Science e Big Data na Indústria"
+    )
 
 st.sidebar.divider()
 
@@ -118,6 +126,7 @@ st.sidebar.markdown("""
 - Plotly
 - Streamlit
 - Scikit-learn
+- Git e Git Hub
 """)
 
 
