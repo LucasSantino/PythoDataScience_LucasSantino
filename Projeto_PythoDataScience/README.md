@@ -29,3 +29,32 @@ Antes do agrupamento, os dados são padronizados utilizando o StandardScaler, ev
 O S&M Analytics demonstra como a análise de dados e o aprendizado de máquina podem ser aplicados ao ambiente industrial para identificar comportamentos semelhantes entre equipamentos, facilitar a interpretação de indicadores operacionais e auxiliar na identificação de possíveis condições de risco.
 
 Os resultados podem apoiar o planejamento de ações de manutenção, contribuindo para uma gestão mais eficiente dos equipamentos e para o desenvolvimento de estratégias de manutenção preditiva.
+
+
+# 5. Análise e interpretação dos resultados
+Com base nos resultados apresentados na dashboard, respondam às
+seguintes perguntas:
+1. Qual cluster apresenta a maior concentração de máquinas
+defeituosas?
+R: O cluster 1 apresenta a maior concentração de maquinas defeituosas, reunindo em K=3, 24 maquinas classificados como defeituosas.
+
+
+2. Quais características operacionais são predominantes nesse
+grupo? 
+R: Nesse grupo são apresentados caracteristicas operacionais predominantes como a produção média de 796,23 unidades, vibração de 2,74 mm/s, corrente elétrica de 15,33 A e temperatura média de 59,06 °C.
+
+
+
+3. Existem máquinas não defeituosas com comportamento
+semelhante ao das máquinas defeituosas? Justifiquem.
+R:Sim, nos resultados com k=2, k=3, k=6, maquinas defeituosas e não defeituosas aparecem no mesmo agrupamento. Indicando que alguns equipamentos apresemtam carateristicas operacionais semelhantes, mesmo possuindo classificaçoes diferentes de status.
+
+
+4. Alterar o número de clusters melhora a interpretação dos dados?
+Comparem os resultados para K = 2, K = 3 e K = 4.
+R: Sim. Com K = 2, as máquinas defeituosas ficam distribuídas em dois grupos. Com K = 3, 24 máquinas defeituosas ficam concentradas em um único cluster, facilitando sua identificação. Já com K = 4, os defeitos ficam mais distribuídos, permitindo uma análise mais detalhada. Portanto, K = 3 oferece uma interpretação mais clara dos defeitos. 
+
+
+5. Como os agrupamentos obtidos podem auxiliar a empresa na
+elaboração de uma estratégia de manutenção preditiva?
+R:Os agrupamentos permitem identificar máquinas com comportamentos operacionais semelhantes e possíveis sinais de falhas. Assim, a empresa pode priorizar inspeções e manutenções nos equipamentos com vibração, corrente e temperatura elevadas, reduzindo falhas inesperadas, custos e paradas na produção.

@@ -643,7 +643,7 @@ if arquivo is not None:
             y="quantidade",
             color="status_analise",
             barmode="group",
-            title="Máquinas por Cluster e Status",
+            title="Máquinas defeituosas e não defeituosas por Cluster",
             labels={
                 "cluster": "Cluster",
                 "quantidade": "Quantidade de máquinas",
