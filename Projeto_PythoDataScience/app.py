@@ -112,7 +112,7 @@ st.sidebar.divider()
 st.sidebar.subheader("Disciplina")
 
 st.sidebar.write(
-    "Python para Data Science", 
+    "Python para Data Science:", 
     "Pós-graduação em Data Science e Big Data na Indústria"
     )
 
